@@ -20,7 +20,7 @@ Open to international remote opportunities as a Senior Software Engineer, Senior
 
 <p align="left"> <a href="https://twitter.com/KoujaMohammad" target="blank"><img src="https://img.shields.io/twitter/follow/KoujaMohamad?logo=twitter&style=for-the-badge" alt="KoujaMohammad" /></a> </p>
 
-- 🔭 I’m currently working in <a href="https://badinangroup.com/badinan-soft/" target="blank">Badinan soft</a>
+- 🔭 I’m currently working in <a href="https://badinangroup.com/badinan-soft/" target="_blank">Badinan soft</a>
 
 - 🌱 I’m currently working as a Software engineer
 
