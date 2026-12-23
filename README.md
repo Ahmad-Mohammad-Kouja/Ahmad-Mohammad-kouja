@@ -1,13 +1,21 @@
 <h1 align="center">Hi 👋, I'm Ahmad Mohammad Kouja</h1>
 <h3 align="center">Software enginner and backend developer</h3>
 <p>
-I am a B.Sc IT Engineer with over 5 years of experience in software engineering, specializing in PHP and the Laravel framework. My expertise in software engineering principles and best practices enables me to develop scalable, maintainable, and reliable solutions from requirement analysis to project delivery.
+I'm a Senior Software Engineer and Technical Lead with 7+ years of experience building backend systems across international logistics, e-commerce, and multi-tenant SaaS platforms.
 
-In addition to my software engineering work, I am also a programming instructor teaching web development. I am passionate about sharing my knowledge and helping others learn the skills they need to succeed in this field.
+I specialize in PHP, Laravel, system design, performance optimization, and cloud infrastructure. 
 
-I am constantly seeking new challenges and opportunities for growth. Currently, I am interested in expanding my knowledge of server management and AWS cloud solutions to provide even more robust and efficient software solutions to my clients.
+I enjoy solving complex engineering problems, particularly those involving financial integrity, database performance, application architecture, and business process automation.
 
-Thank you for taking the time to learn about me, and I look forward to collaborating with you on exciting projects in the future
+At Badinan Soft, I lead a three-person engineering team working on Yalla-Cargo, an international logistics platform serving 30,000 active users and processing approximately 30,000 orders per month.
+
+I have experience hiring and mentoring engineers, leading technical discussions, establishing engineering standards, and translating business requirements into technical solutions.
+
+My background as a programming instructor and volunteer mentor has also shaped how I approach leadership, knowledge sharing, and team development.
+
+I'm particularly interested in backend architecture, high-performance applications, applied AI, and engineering leadership.
+
+Open to international remote opportunities as a Senior Software Engineer, Senior Backend Engineer, or Technical Lead.
 </p>
 
 <p align="left"> <a href="https://twitter.com/KoujaMohammad" target="blank"><img src="https://img.shields.io/twitter/follow/KoujaMohamad?logo=twitter&style=for-the-badge" alt="KoujaMohammad" /></a> </p>
@@ -26,7 +34,7 @@ Thank you for taking the time to learn about me, and I look forward to collabora
 
 - 🖋️ My Personal <a href="https://medium.com/@kouja.ahmad.mohammad" target="blank">Blog</a> 
 
-- 📄 Know about my experiences <a href="https://drive.google.com/file/d/1sOD8UGq1aMCI7mkA7gDcAuidgeP7fagV/view?usp=sharing" target="blank">Resume</a>
+- 📄 Know about my experiences <a href="https://drive.google.com/file/d/1yxJFgdegYeaFku-myK-3hT6oEdhg9hhZ/view?usp=sharing" target="blank">Resume</a>
 <br/>
 <h3 align="center" > <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30" height="30" style="margin-right: 10px;">Connect with me 🤝 </h3>
 
